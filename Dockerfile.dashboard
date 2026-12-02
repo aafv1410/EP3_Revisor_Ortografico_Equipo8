@@ -1,0 +1,5 @@
+FROM python:3.13-slim
+WORKDIR /srv
+RUN pip install --no-cache-dir streamlit==1.68.0 requests==2.34.2 pillow==13.0.0
+COPY dashboard dashboard
+CMD ["streamlit","run","dashboard/dashboard.py","--server.address=0.0.0.0","--browser.gatherUsageStats=false"]

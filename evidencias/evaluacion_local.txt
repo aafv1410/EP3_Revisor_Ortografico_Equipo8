@@ -1,0 +1,10 @@
+Evaluando 60 imagenes de 'test' con el modelo 1.0.0...
+
+grupo     imgs | IMAGEN  acc   prec  recall   F1  | PALABRA  prec  recall   F1   sug.top1  (TP FP FN)
+todas       60 |        0.983 0.971 1.000  0.985 |        0.980 0.941  0.960   0.958    (48 1 3)
+facil       27 |        1.000 1.000 1.000  1.000 |        1.000 0.950  0.974   0.947    (19 0 1)
+media       23 |        1.000 1.000 1.000  1.000 |        1.000 0.920  0.958   1.000    (23 0 2)
+dificil     10 |        0.900 0.800 1.000  0.889 |        0.857 1.000  0.923   0.833    (6 1 0)
+
+Matriz de confusion por imagen (todas): {'TP': 33, 'TN': 26, 'FP': 1}
+Guardado en evidencias/evaluacion_local.json

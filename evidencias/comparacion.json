@@ -1,0 +1,100 @@
+{
+  "0": {
+    "imagen": {
+      "accuracy": 0.9667,
+      "precision": 0.9697,
+      "recall": 0.9697,
+      "f1": 0.9697,
+      "matriz": {
+        "TP": 32,
+        "TN": 26,
+        "FP": 1,
+        "FN": 1
+      },
+      "imagenes": 60
+    },
+    "palabra": {
+      "precision": 0.9787,
+      "recall": 0.902,
+      "f1": 0.9388,
+      "tp": 46,
+      "fp": 1,
+      "fn": 5,
+      "sugerencia_top1": 0.9565
+    }
+  },
+  "2": {
+    "imagen": {
+      "accuracy": 0.9833,
+      "precision": 0.9706,
+      "recall": 1.0,
+      "f1": 0.9851,
+      "matriz": {
+        "TP": 33,
+        "TN": 26,
+        "FP": 1
+      },
+      "imagenes": 60
+    },
+    "palabra": {
+      "precision": 0.9796,
+      "recall": 0.9412,
+      "f1": 0.96,
+      "tp": 48,
+      "fp": 1,
+      "fn": 3,
+      "sugerencia_top1": 0.9583
+    }
+  },
+  "errores": [
+    {
+      "archivo": "img_007.png",
+      "esperado": [
+        "lmitados",
+        "inbita"
+      ],
+      "marcas": [
+        "inbita"
+      ],
+      "ocr": "Taller de inteligencia artificial Inbita a tus compañeros y a tu familia Cupos Imitados por orden de llegada",
+      "etiqueta": "Taller de inteligencia artificial / Inbita a tus compañeros y a tu familia / Cupos lmitados por orden de llegada",
+      "decision": "CORREGIR"
+    },
+    {
+      "archivo": "img_015.png",
+      "esperado": [],
+      "marcas": [
+        "estadiantes"
+      ],
+      "ocr": "Taller de inteligencia artificial Consulta los requisitos con tu coordinador académico. Entrada liberada para estadiantes",
+      "etiqueta": "Taller de inteligencia artificial / Consulta los requisitos con tu coordinador académico / Entrada liberada para estudiantes",
+      "decision": "CORREGIR"
+    },
+    {
+      "archivo": "img_037.png",
+      "esperado": [
+        "esarán",
+        "lmitados"
+      ],
+      "marcas": [
+        "esarán"
+      ],
+      "ocr": "Beca de excelencia académica Más de cien empresas esarán presentes Cupos Imitados por orden de llegada",
+      "etiqueta": "Beca de excelencia académica / Más de cien empresas esarán presentes / Cupos lmitados por orden de llegada",
+      "decision": "CORREGIR"
+    },
+    {
+      "archivo": "img_151.png",
+      "esperado": [
+        "nueestro",
+        "citio"
+      ],
+      "marcas": [
+        "nueestro"
+      ],
+      "ocr": "Noche de talentos Revisa la información en nueestro citio web Cupos limitados por orden de llegada",
+      "etiqueta": "Noche de talentos / Revisa la información en nueestro citio web / Cupos limitados por orden de llegada",
+      "decision": "CORREGIR"
+    }
+  ]
+}

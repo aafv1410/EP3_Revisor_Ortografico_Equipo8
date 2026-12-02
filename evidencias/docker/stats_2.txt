@@ -1,0 +1,55 @@
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.37%     56.16MiB / 7.638GiB   0.72%     19.9MB / 19.9MB   0B / 852kB   3
+fb8bf58f8ca1   ep3_revisor-api-2      0.12%     38.45MiB / 7.638GiB   0.49%     914B / 126B       0B / 852kB   1
+99c513032d77   ep3_revisor-modelo-1   95.49%    91.66MiB / 7.638GiB   1.17%     19.7MB / 440kB    0B / 926kB   2
+7b37a28c9514   ep3_revisor-modelo-2   0.11%     90.48MiB / 7.638GiB   1.16%     1.04kB / 126B     0B / 877kB   2
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      2.94%     55.73MiB / 7.638GiB   0.71%     21.9MB / 21.9MB   0B / 852kB   5
+fb8bf58f8ca1   ep3_revisor-api-2      2.84%     51.9MiB / 7.638GiB    0.66%     2.84MB / 2.82MB   0B / 852kB   6
+99c513032d77   ep3_revisor-modelo-1   24.14%    108.2MiB / 7.638GiB   1.38%     21.5MB / 470kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   98.36%    108.2MiB / 7.638GiB   1.38%     2.73MB / 44.4kB   0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.03%     56.43MiB / 7.638GiB   0.72%     23.3MB / 23.3MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      5.03%     53.16MiB / 7.638GiB   0.68%     3.98MB / 3.98MB   0B / 852kB   6
+99c513032d77   ep3_revisor-modelo-1   95.05%    103.7MiB / 7.638GiB   1.33%     22.5MB / 487kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   85.43%    106.9MiB / 7.638GiB   1.37%     3.78MB / 72.3kB   0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.54%     56.35MiB / 7.638GiB   0.72%     24.7MB / 24.7MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      2.99%     52.83MiB / 7.638GiB   0.68%     5MB / 4.99MB      0B / 852kB   6
+99c513032d77   ep3_revisor-modelo-1   50.51%    92.75MiB / 7.638GiB   1.19%     24MB / 533kB      0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   104.79%   108.4MiB / 7.638GiB   1.39%     5.62MB / 109kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.90%     58.14MiB / 7.638GiB   0.74%     27.3MB / 27.3MB   0B / 852kB   7
+fb8bf58f8ca1   ep3_revisor-api-2      2.35%     53.32MiB / 7.638GiB   0.68%     5.88MB / 5.85MB   0B / 852kB   6
+99c513032d77   ep3_revisor-modelo-1   52.91%    103.2MiB / 7.638GiB   1.32%     25.1MB / 560kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   97.70%    103.5MiB / 7.638GiB   1.32%     6.96MB / 140kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.76%     58.28MiB / 7.638GiB   0.75%     28.8MB / 28.7MB   0B / 852kB   7
+fb8bf58f8ca1   ep3_revisor-api-2      5.10%     52.9MiB / 7.638GiB    0.68%     7.35MB / 7.34MB   0B / 852kB   5
+99c513032d77   ep3_revisor-modelo-1   96.36%    103.6MiB / 7.638GiB   1.32%     27.2MB / 601kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   71.77%    91.11MiB / 7.638GiB   1.16%     8.06MB / 171kB    0B / 877kB   2
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.64%     58.04MiB / 7.638GiB   0.74%     30.7MB / 30.7MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      4.40%     52.76MiB / 7.638GiB   0.67%     9.35MB / 9.34MB   0B / 852kB   5
+99c513032d77   ep3_revisor-modelo-1   97.19%    103.8MiB / 7.638GiB   1.33%     28.8MB / 636kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   97.30%    107.1MiB / 7.638GiB   1.37%     10.4MB / 218kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.21%     58.15MiB / 7.638GiB   0.74%     31.8MB / 31.8MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      2.44%     53.16MiB / 7.638GiB   0.68%     11.3MB / 11.3MB   0B / 852kB   6
+99c513032d77   ep3_revisor-modelo-1   97.36%    108.7MiB / 7.638GiB   1.39%     30.6MB / 672kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   91.95%    108.2MiB / 7.638GiB   1.38%     11.7MB / 243kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.30%     57.88MiB / 7.638GiB   0.74%     33.3MB / 33.2MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      3.41%     54.71MiB / 7.638GiB   0.70%     13MB / 13MB       0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   97.30%    102.2MiB / 7.638GiB   1.31%     32.2MB / 712kB    0B / 926kB   3
+7b37a28c9514   ep3_revisor-modelo-2   88.31%    100.7MiB / 7.638GiB   1.29%     13.3MB / 282kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      2.91%     57.5MiB / 7.638GiB    0.74%     34.3MB / 34.3MB   0B / 852kB   6
+fb8bf58f8ca1   ep3_revisor-api-2      4.34%     56.38MiB / 7.638GiB   0.72%     14.9MB / 14.9MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   81.21%    91MiB / 7.638GiB      1.16%     33.7MB / 747kB    0B / 926kB   2
+7b37a28c9514   ep3_revisor-modelo-2   76.22%    108.3MiB / 7.638GiB   1.38%     14.3MB / 304kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      0.33%     57.16MiB / 7.638GiB   0.73%     35.7MB / 35.7MB   0B / 852kB   7
+fb8bf58f8ca1   ep3_revisor-api-2      0.45%     55.6MiB / 7.638GiB    0.71%     16.6MB / 16.6MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   2.87%     90.07MiB / 7.638GiB   1.15%     34.7MB / 765kB    0B / 926kB   2
+7b37a28c9514   ep3_revisor-modelo-2   96.03%    102.8MiB / 7.638GiB   1.31%     16.5MB / 345kB    0B / 877kB   3

@@ -1,0 +1,36 @@
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      0.13%     38.55MiB / 7.638GiB   0.49%     1.21kB / 126B   0B / 852kB   1
+99c513032d77   ep3_revisor-modelo-1   0.14%     90.47MiB / 7.638GiB   1.16%     2.16kB / 126B   0B / 877kB   2
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.27%     52.46MiB / 7.638GiB   0.67%     1.99MB / 1.97MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   97.70%    103.4MiB / 7.638GiB   1.32%     1.2MB / 27.5kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      5.14%     53.22MiB / 7.638GiB   0.68%     5.09MB / 5.09MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   99.02%    104.2MiB / 7.638GiB   1.33%     5MB / 89.8kB      0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.00%     54.02MiB / 7.638GiB   0.69%     6.58MB / 6.56MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   104.55%   117MiB / 7.638GiB     1.50%     6.44MB / 120kB    0B / 877kB   4
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.21%     54.4MiB / 7.638GiB    0.70%     7.58MB / 7.57MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.44%    107.3MiB / 7.638GiB   1.37%     7.42MB / 150kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      5.41%     54.08MiB / 7.638GiB   0.69%     9.69MB / 9.57MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   99.41%    107.5MiB / 7.638GiB   1.37%     9.38MB / 195kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.28%     54.7MiB / 7.638GiB    0.70%     10.8MB / 10.8MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   97.72%    108.5MiB / 7.638GiB   1.39%     10.5MB / 228kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.99%     54.26MiB / 7.638GiB   0.69%     12.5MB / 12.4MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.63%    103.6MiB / 7.638GiB   1.32%     12.2MB / 264kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      3.53%     54.28MiB / 7.638GiB   0.69%     13.9MB / 13.9MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.78%    109MiB / 7.638GiB     1.39%     13.6MB / 295kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      4.42%     54.48MiB / 7.638GiB   0.70%     15.9MB / 15.9MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.44%    91.46MiB / 7.638GiB   1.17%     15.2MB / 328kB    0B / 877kB   2
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      5.26%     54.51MiB / 7.638GiB   0.70%     17.3MB / 17.3MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.59%    107.4MiB / 7.638GiB   1.37%     17.3MB / 383kB    0B / 877kB   3
+CONTAINER ID   NAME                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O    PIDS
+69fe77edde6d   ep3_revisor-api-1      2.61%     53.57MiB / 7.638GiB   0.68%     19.7MB / 19.7MB   0B / 852kB   7
+99c513032d77   ep3_revisor-modelo-1   98.61%    102.2MiB / 7.638GiB   1.31%     19.1MB / 418kB    0B / 877kB   3

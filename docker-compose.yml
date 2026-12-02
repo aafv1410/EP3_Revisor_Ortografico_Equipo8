@@ -1,0 +1,53 @@
+services:
+  modelo:
+    build:
+      context: .
+      dockerfile: Dockerfile.modelo
+    environment:
+      OMP_THREAD_LIMIT: "1"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8080/ping',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      API_KEY: ${API_KEY:?Genere .env con scripts/configurar.py}
+      LIMITE_POR_MINUTO: ${LIMITE_POR_MINUTO:-60}
+    depends_on:
+      modelo:
+        condition: service_healthy
+  gateway:
+    build: ./gateway
+    depends_on: [api]
+    environment:
+      HTTPS_PUBLICO: "8443"
+    ports: ["127.0.0.1:8443:443","127.0.0.1:8081:80"]
+    volumes: ["privado:/etc/nginx/certs","publico:/confianza"]
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    depends_on: [gateway]
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      API_URL: https://gateway
+      API_KEY: ${API_KEY:?Configure .env}
+      CERTIFICADO: /confianza/servidor.crt
+    volumes: ["publico:/confianza:ro"]
+  pruebas:
+    profiles: ["calidad"]
+    build:
+      context: .
+      dockerfile: Dockerfile.pruebas
+    working_dir: /srv
+    volumes: [".:/srv","publico:/confianza:ro"]
+    environment:
+      API_KEY: ${API_KEY:?Configure .env}
+      CERTIFICADO: /confianza/servidor.crt
+volumes:
+  privado:
+  publico:

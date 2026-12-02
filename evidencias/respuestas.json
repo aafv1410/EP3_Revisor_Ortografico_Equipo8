@@ -1,0 +1,139 @@
+{
+  "ping": {
+    "estado_http": 200,
+    "respuesta": {
+      "estado": "ok"
+    }
+  },
+  "006": {
+    "modelo_version": "1.0.0",
+    "decision": "APROBAR",
+    "motivo_decision": "No se encontraron faltas de ortografia.",
+    "resumen": {
+      "palabras_leidas": 17,
+      "palabras_revisadas": 10,
+      "faltas": 0,
+      "dudosas": 0
+    },
+    "faltas": [],
+    "dudosas": [],
+    "texto_detectado": "Ceremonia de titulación Te esperamos en el auditorio principal Atención de lunes a viernes por la mañana",
+    "imagen": {
+      "ancho": 1200,
+      "alto": 366
+    },
+    "tiempo_ms": 150.9
+  },
+  "013": {
+    "modelo_version": "1.0.0",
+    "decision": "CORREGIR",
+    "motivo_decision": "Se encontraron 2 posible(s) falta(s) de ortografia. No publicar hasta corregirlas.",
+    "resumen": {
+      "palabras_leidas": 20,
+      "palabras_revisadas": 14,
+      "faltas": 2,
+      "dudosas": 0
+    },
+    "faltas": [
+      {
+        "palabra": "Atenkión",
+        "tipo": "letras",
+        "distancia": 1,
+        "sugerencias": [
+          "Atención"
+        ],
+        "confianza_ocr": 93.0,
+        "caja": {
+          "x": 60,
+          "y": 413,
+          "ancho": 121,
+          "alto": 22
+        },
+        "linea": 5,
+        "motivo": "'Atenkión' no existe en el vocabulario. La palabra mas cercana es 'Atención' (distancia de edicion 1)."
+      },
+      {
+        "palabra": "mñaana",
+        "tipo": "letras",
+        "distancia": 1,
+        "sugerencias": [
+          "mañana"
+        ],
+        "confianza_ocr": 91.0,
+        "caja": {
+          "x": 550,
+          "y": 413,
+          "ancho": 109,
+          "alto": 22
+        },
+        "linea": 5,
+        "motivo": "'mñaana' no existe en el vocabulario. La palabra mas cercana es 'mañana' (distancia de edicion 1)."
+      }
+    ],
+    "dudosas": [],
+    "texto_detectado": "Programa de práctica profesional La actividad es gratuita para todos los estudiantes Atenkión de lunes a viernes por la mñaana",
+    "imagen": {
+      "ancho": 1000,
+      "alto": 510
+    },
+    "tiempo_ms": 213.4
+  },
+  "015": {
+    "modelo_version": "1.0.0",
+    "decision": "CORREGIR",
+    "motivo_decision": "Se encontraron 1 posible(s) falta(s) de ortografia. No publicar hasta corregirlas.",
+    "resumen": {
+      "palabras_leidas": 15,
+      "palabras_revisadas": 13,
+      "faltas": 1,
+      "dudosas": 0
+    },
+    "faltas": [
+      {
+        "palabra": "estadiantes",
+        "tipo": "letras",
+        "distancia": 1,
+        "sugerencias": [
+          "estudiantes"
+        ],
+        "confianza_ocr": 64.0,
+        "caja": {
+          "x": 272,
+          "y": 229,
+          "ancho": 108,
+          "alto": 29
+        },
+        "linea": 3,
+        "motivo": "'estadiantes' no existe en el vocabulario. La palabra mas cercana es 'estudiantes' (distancia de edicion 1)."
+      }
+    ],
+    "dudosas": [],
+    "texto_detectado": "Taller de inteligencia artificial Consulta los requisitos con tu coordinador académico. Entrada liberada para estadiantes",
+    "imagen": {
+      "ancho": 1212,
+      "alto": 333
+    },
+    "tiempo_ms": 156.0
+  },
+  "homofono": {
+    "modelo_version": "1.0.0",
+    "decision": "APROBAR",
+    "motivo_decision": "No se encontraron faltas de ortografia.",
+    "resumen": {
+      "palabras_leidas": 6,
+      "palabras_revisadas": 4,
+      "faltas": 0,
+      "dudosas": 0
+    },
+    "faltas": [],
+    "dudosas": [],
+    "texto_detectado": "La casa de animales está prohibida",
+    "imagen": {
+      "ancho": 960,
+      "alto": 240
+    },
+    "tiempo_ms": 146.5
+  },
+  "https_salud": 200,
+  "http_salud": 301
+}

@@ -1,0 +1,9 @@
+NAME                      IMAGE                   COMMAND                  SERVICE     CREATED              STATUS                        PORTS
+ep3_revisor-api-1         ep3_revisor-api         "uvicorn app.api:des…"   api         2 minutes ago        Up 2 minutes                  
+ep3_revisor-api-2         ep3_revisor-api         "uvicorn app.api:des…"   api         About a minute ago   Up About a minute             
+ep3_revisor-api-3         ep3_revisor-api         "uvicorn app.api:des…"   api         18 seconds ago       Up 7 seconds                  
+ep3_revisor-dashboard-1   ep3_revisor-dashboard   "streamlit run dashb…"   dashboard   2 minutes ago        Up 2 minutes                  127.0.0.1:8501->8501/tcp
+ep3_revisor-gateway-1     ep3_revisor-gateway     "/docker-entrypoint.…"   gateway     2 minutes ago        Up 2 minutes                  127.0.0.1:8081->80/tcp, 127.0.0.1:8443->443/tcp
+ep3_revisor-modelo-1      ep3_revisor-modelo      "serve"                  modelo      2 minutes ago        Up 2 minutes (healthy)        8080/tcp
+ep3_revisor-modelo-2      ep3_revisor-modelo      "serve"                  modelo      About a minute ago   Up About a minute (healthy)   8080/tcp
+ep3_revisor-modelo-3      ep3_revisor-modelo      "serve"                  modelo      18 seconds ago       Up 17 seconds (healthy)       8080/tcp
